@@ -16,6 +16,38 @@
     "color": "#825942"
   },
   {
+    "id": "atene-democrazia",
+    "name": "Atene: cittadini e democrazia",
+    "start": {
+      "year": 508,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 430,
+      "era": "BCE"
+    },
+    "history": "Dalle riforme di Clistene all’Atene del V secolo. La fascia arriva alla peste del 430 a.C. per orientare la lettura: non indica la fine della democrazia. La lezione ripercorre anche le riforme precedenti di Solone.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "sparta-societa",
+    "name": "Sparta: società e cultura",
+    "start": {
+      "year": 480,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 371,
+      "era": "BCE"
+    },
+    "history": "Dalle Termopili a Leuttra: due riferimenti per collocare la Sparta classica. La lezione ricostruisce istituzioni, educazione e gruppi sociali senza attribuire loro una data unica di nascita.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "cesare-augusto",
     "name": "Cesare e Augusto",
     "start": {
