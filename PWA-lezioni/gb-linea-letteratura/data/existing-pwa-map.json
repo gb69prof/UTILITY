@@ -1624,5 +1624,28 @@
     "manifestVerified": true,
     "immagineAssociata": null,
     "fragmentVerified": "mandragola"
+  },
+  {
+    "repo": "II-anno",
+    "path": "Antologia/Specchio-Pirandello/index.html",
+    "title": "Lo specchio di Pirandello | gbprof",
+    "manifests": [
+      "<link rel=\"manifest\" href=\"./manifest.webmanifest\">"
+    ],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Antologia/Specchio-Pirandello/",
+    "id": "ii-anno-antologia-specchio-pirandello",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "pirandello",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Lo specchio di Pirandello | gbprof",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/II-anno/Antologia/Specchio-Pirandello/manifest.webmanifest",
+    "manifestName": "Lo specchio di Pirandello — gbprof",
+    "manifestVerified": true,
+    "immagineAssociata": null
   }
 ]

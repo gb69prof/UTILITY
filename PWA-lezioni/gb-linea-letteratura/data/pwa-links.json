@@ -739,5 +739,16 @@
     "immagine": null,
     "checkedAt": "2026-11-29",
     "fragment": "mandragola"
+  },
+  {
+    "id": "ii-anno-antologia-specchio-pirandello",
+    "entity": "pirandello",
+    "repository": "II-anno",
+    "path": "Antologia/Specchio-Pirandello/index.html",
+    "url": "https://gbprof.it/II-anno/Antologia/Specchio-Pirandello/",
+    "titolo": "Lo specchio di Pirandello · Uno, nessuno e centomila",
+    "tipo": "opera",
+    "immagine": null,
+    "checkedAt": "2026-11-29"
   }
 ]
