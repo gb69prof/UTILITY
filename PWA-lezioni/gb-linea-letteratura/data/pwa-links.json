@@ -702,5 +702,18 @@
     "immagine": null,
     "checkedAt": "2026-11-29",
     "fragment": "machiavelli"
+  },
+  {
+    "id": "iv-anno-letteratura-a-zante-index-html-zacinto",
+    "entity": "a-zacinto",
+    "repository": "IV-anno",
+    "path": "Letteratura/a-Zante/index.html",
+    "url": "https://gbprof.it/IV-anno/Letteratura/a-Zante/#zacinto",
+    "titolo": "A Zacinto · La nave dell’esilio",
+    "tipo": "opera",
+    "immagine": null,
+    "checkedAt": "2026-11-29",
+    "formato": "web",
+    "fragment": "zacinto"
   }
 ]

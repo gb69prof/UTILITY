@@ -822,5 +822,31 @@
         "url": "https://catalogue.bnf.fr/ark%3A/12148/cb47319448f"
       }
     ]
+  },
+  {
+    "id": "a-zacinto",
+    "nome": "A Zacinto",
+    "annoInizio": 1803,
+    "annoFine": 1803,
+    "colore": "#805638",
+    "descrizioneBreve": "L’isola natale, il ritorno di Ulisse e l’esilio del poeta: cinque immagini guidano la lettura del sonetto di Foscolo.",
+    "autoriAssociati": [
+      "foscolo"
+    ],
+    "pwaLinks": [
+      "iv-anno-letteratura-a-zante-index-html-zacinto"
+    ],
+    "notaDate": "1803: prima pubblicazione nelle Poesie, presso Destefanis a Milano. Non è la data di composizione.",
+    "kind": "percorso",
+    "fonti": [
+      {
+        "titolo": "Poesie di Ugo Foscolo, edizione Destefanis del 1803",
+        "url": "https://www.bibliotecadigitale.unipv.eu/handle/20.500.12460/106563"
+      },
+      {
+        "titolo": "Ugo Foscolo, Dizionario Biografico degli Italiani",
+        "url": "https://www.treccani.it/enciclopedia/ugo-foscolo_(Dizionario-Biografico)/"
+      }
+    ]
   }
 ]

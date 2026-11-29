@@ -1558,5 +1558,27 @@
     "manifestVerified": true,
     "immagineAssociata": null,
     "fragmentVerified": "machiavelli"
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/a-Zante/index.html",
+    "title": "Zante interiore — Un viaggio in Foscolo",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/a-Zante/#zacinto",
+    "id": "iv-anno-letteratura-a-zante-index-html-zacinto",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "a-zacinto",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Zante interiore — Un viaggio in Foscolo",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null,
+    "fragmentVerified": "zacinto"
   }
 ]
