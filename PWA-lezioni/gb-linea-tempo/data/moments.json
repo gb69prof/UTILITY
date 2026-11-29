@@ -16,6 +16,86 @@
     "color": "#825942"
   },
   {
+    "id": "cesare-augusto",
+    "name": "Cesare e Augusto",
+    "start": {
+      "year": 100,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 14,
+      "era": "CE"
+    },
+    "history": "Dalla nascita di Cesare alla morte di Augusto: crisi della Repubblica, guerre civili e nascita del Principato. La lezione ricostruisce anche le premesse del II secolo a.C.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "potere-e-sangue-roma",
+    "name": "Il potere e il sangue",
+    "start": {
+      "year": 44,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 69,
+      "era": "CE"
+    },
+    "history": "Dall’assassinio di Cesare all’anno dei quattro imperatori, attraverso la dinastia giulio-claudia e il problema della successione.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "roma-potere-esercito-crisi",
+    "name": "Roma: potere, esercito e crisi",
+    "start": {
+      "year": 69,
+      "era": "CE"
+    },
+    "end": {
+      "year": 305,
+      "era": "CE"
+    },
+    "history": "Dall’anno dei quattro imperatori all’abdicazione di Diocleziano: l’Impero dei Flavi, degli Antonini e dei Severi, la crisi del III secolo e la svolta della tetrarchia.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "diocleziano-costantino",
+    "name": "Roma cambia volto: Diocleziano e Costantino",
+    "start": {
+      "year": 284,
+      "era": "CE"
+    },
+    "end": {
+      "year": 337,
+      "era": "CE"
+    },
+    "history": "Dall’ascesa di Diocleziano alla morte di Costantino: tetrarchia, trasformazioni dell’Impero e nuovo ruolo del cristianesimo. La lezione si apre sulla crisi del III secolo.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "costantino-carlo-magno",
+    "name": "Da Costantino a Carlo Magno",
+    "start": {
+      "year": 337,
+      "era": "CE"
+    },
+    "end": {
+      "year": 800,
+      "era": "CE"
+    },
+    "history": "Dalla morte di Costantino all’incoronazione di Carlo Magno: la fine dell’Impero d’Occidente e i nuovi equilibri medievali.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "lotta-investiture",
     "name": "Lotta per le investiture",
     "start": {
