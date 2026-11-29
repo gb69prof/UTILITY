@@ -240,6 +240,70 @@
     "color": "#825942"
   },
   {
+    "id": "approdo-colombo",
+    "name": "L’approdo di Colombo",
+    "start": {
+      "year": 1492,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1492,
+      "era": "CE"
+    },
+    "history": "Il 12 ottobre Colombo approda nei Caraibi, dove vivono popolazioni indigene. La lezione ricostruisce le società preesistenti e i rapporti transatlantici fra XV e XVI secolo.",
+    "region": "Americhe",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "prime-guerre-italia",
+    "name": "Le prime guerre d’Italia",
+    "start": {
+      "year": 1494,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1516,
+      "era": "CE"
+    },
+    "history": "Dalla discesa di Carlo VIII alla pace di Noyon: le prime fasi di un conflitto più ampio, che si conclude nel 1559.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "carlo-v",
+    "name": "Carlo V",
+    "start": {
+      "year": 1500,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1558,
+      "era": "CE"
+    },
+    "history": "La vita di Carlo V, fra monarchia composita, rivalità europee e divisione religiosa. La lezione tratta anche la pace del 1559, successiva alla sua morte.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "riforma-controriforma",
+    "name": "Riforma e Controriforma",
+    "start": {
+      "year": 1517,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1563,
+      "era": "CE"
+    },
+    "history": "Dalle tesi di Lutero alla conclusione del Concilio di Trento. La fascia delimita il periodo centrale della lezione, non tutte le conseguenze delle riforme.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "rivoluzione-francese",
     "name": "Rivoluzione francese",
     "start": {
