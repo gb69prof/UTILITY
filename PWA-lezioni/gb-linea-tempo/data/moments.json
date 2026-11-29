@@ -384,6 +384,102 @@
     "color": "#825942"
   },
   {
+    "id": "prima-rivoluzione-inglese",
+    "name": "La prima rivoluzione inglese",
+    "start": {
+      "year": 1640,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1660,
+      "era": "CE"
+    },
+    "history": "Dalla convocazione del Lungo Parlamento alla Restaurazione degli Stuart: guerra civile dal 1642, esecuzione di Carlo I, repubblica e Protettorato.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "seconda-rivoluzione-inglese",
+    "name": "La seconda rivoluzione inglese",
+    "start": {
+      "year": 1688,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1689,
+      "era": "CE"
+    },
+    "history": "Dallo sbarco di Guglielmo d’Orange al Bill of Rights: cambia il rapporto tra monarchia e Parlamento. Nelle isole britanniche i conflitti continuano oltre il 1689.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "successione-spagnola",
+    "name": "La guerra di successione spagnola",
+    "start": {
+      "year": 1701,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1714,
+      "era": "CE"
+    },
+    "history": "Dalla contesa per il trono spagnolo alle paci di Utrecht, Rastatt e Baden: le potenze europee ridefiniscono territori ed equilibri.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "successione-polacca",
+    "name": "La guerra di successione polacca",
+    "start": {
+      "year": 1733,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1738,
+      "era": "CE"
+    },
+    "history": "Una doppia elezione al trono polacco apre una guerra europea. Dai preliminari del 1735 alla pace di Vienna del 1738 cambiano anche gli equilibri della penisola italiana.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "successione-austriaca",
+    "name": "La guerra di successione austriaca",
+    "start": {
+      "year": 1740,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1748,
+      "era": "CE"
+    },
+    "history": "Dall’ascesa di Maria Teresa e dall’invasione prussiana della Slesia alla pace di Aquisgrana.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "guerra-sette-anni",
+    "name": "La guerra dei Sette anni",
+    "start": {
+      "year": 1756,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1763,
+      "era": "CE"
+    },
+    "history": "Dalla svolta delle alleanze europee alle paci di Parigi e Hubertusburg. La lezione ricostruisce anche le ostilità già iniziate in Nord America nel 1754.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "rivoluzione-francese",
     "name": "Rivoluzione francese",
     "start": {

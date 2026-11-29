@@ -388,7 +388,8 @@
     "year": "III",
     "order": 1640,
     "cards": [
-      "moderna"
+      "moderna",
+      "prima-rivoluzione-inglese"
     ]
   },
   {
@@ -397,7 +398,8 @@
     "year": "III",
     "order": 1688,
     "cards": [
-      "moderna"
+      "moderna",
+      "seconda-rivoluzione-inglese"
     ]
   },
   {
@@ -425,7 +427,8 @@
     "year": "III",
     "order": 1701,
     "cards": [
-      "moderna"
+      "moderna",
+      "successione-spagnola"
     ]
   },
   {
@@ -434,7 +437,8 @@
     "year": "III",
     "order": 1733,
     "cards": [
-      "moderna"
+      "moderna",
+      "successione-polacca"
     ]
   },
   {
@@ -444,7 +448,8 @@
     "order": 1740,
     "cards": [
       "moderna",
-      "sacro-impero"
+      "sacro-impero",
+      "successione-austriaca"
     ]
   },
   {
@@ -453,7 +458,8 @@
     "year": "III",
     "order": 1756,
     "cards": [
-      "moderna"
+      "moderna",
+      "guerra-sette-anni"
     ]
   },
   {
