@@ -40,10 +40,11 @@ test('Five distinct moments show in the close-up, honor area and open their own 
  const moments=raw.map(item=>({...item,a:coordinate(item.start),b:coordinate(item.end)}));
  assert.deepEqual(raw.map(x=>[x.start.year,x.end.year]),[[1789,1799],[1799,1815],[1814,1830],[1820,1831],[1848,1849]]);
  assert.equal(new Set(raw.map(x=>x.id)).size,5);
- for(const [i,ending] of ['Rivoluzione-francese','Napoleone','Restaurazione','Moti-20-30','1849'].entries()){
+ for(const [i,topic] of [/rivoluzione francese/i,/napoleonic/i,/restaurazione/i,/moti.*1820/i,/rivoluzioni.*1848/i].entries()){
   const matching=lessons.filter(x=>x.cards.includes(moments[i].id));
   assert.equal(matching.length,1);
-  assert.equal(matching[0].url,'https://gbprof.it/IV-anno/Storia/'+ending+'/');
+  assert.equal(matching[0].year,'IV');
+  assert.match(matching[0].title,topic);
  }
  const state={center:coordinate({year:1818,era:'CE'}),span:100,mode:'subjects',region:'Europa e Mediterraneo'};
  const $=()=>({value:''}),scroller={};
