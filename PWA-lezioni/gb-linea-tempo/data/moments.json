@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rivoluzione-francese",
+    "name": "Rivoluzione francese",
+    "start": {
+      "year": 1789,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1799,
+      "era": "CE"
+    },
+    "history": "Dalla crisi dell’Antico Regime al colpo di Stato del 18 brumaio.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "eta-napoleonica",
+    "name": "Età napoleonica",
+    "start": {
+      "year": 1799,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1815,
+      "era": "CE"
+    },
+    "history": "Dal Consolato e dall’Impero alla caduta di Napoleone. La lezione ricostruisce anche le campagne precedenti.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "restaurazione",
+    "name": "Restaurazione",
+    "start": {
+      "year": 1814,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1830,
+      "era": "CE"
+    },
+    "history": "Dal Congresso di Vienna alla Rivoluzione di luglio in Francia. Il 1830 è un riferimento per orientarsi: gli equilibri della Restaurazione non finiscono nello stesso momento in tutta Europa.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "moti-1820-1831",
+    "name": "Moti del 1820–1831",
+    "start": {
+      "year": 1820,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1831,
+      "era": "CE"
+    },
+    "history": "Due ondate rivoluzionarie, nel 1820–1821 e nel 1830–1831, con rivendicazioni costituzionali e nazionali. La fascia racchiude entrambe, non una rivolta continua.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "rivoluzioni-1848",
+    "name": "Rivoluzioni del 1848–1849",
+    "start": {
+      "year": 1848,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1849,
+      "era": "CE"
+    },
+    "history": "La Primavera dei popoli e i suoi sviluppi: rivoluzioni europee, guerra e nuove esperienze politiche negli Stati italiani.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  }
+]

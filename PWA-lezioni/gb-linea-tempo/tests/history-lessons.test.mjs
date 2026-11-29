@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const read=path=>fs.readFileSync(new URL('../'+path,import.meta.url),'utf8');
 const lessons=JSON.parse(read('data/history-lessons.json'));
-const cards=new Set([...JSON.parse(read('data/epochs.json')),...JSON.parse(read('data/civilizations.json')).items].map(item=>item.id));
+const cards=new Set([...JSON.parse(read('data/epochs.json')),...JSON.parse(read('data/civilizations.json')).items,...JSON.parse(read('data/moments.json'))].map(item=>item.id));
 const roots={I:'/I-anno/Storia/',II:'/II-anno/Storia/',III:'/III-anno/storia/',IV:'/IV-anno/Storia/',V:'/V-anno/Storia/'};
 test('Direct school links are unique, chronological, public paths with existing card IDs',()=>{
  const canonical=new Set();
@@ -33,4 +33,25 @@ test('Each detail renders only its relevant links and still offers the five inde
  assert.equal((noMatch.match(/<a /g)||[]).length,5);
  assert.match(js,/\$\{schoolLinks\(item\)\}/);
  assert.match(read('sw.js'),/"\.\/data\/history-lessons\.json"/);
+});
+test('Five distinct moments show in the close-up, honor area and open their own IV-year links',async()=>{
+ const {coordinate}=await import('../chronology.mjs');
+ const js=read('app.mjs'), raw=JSON.parse(read('data/moments.json'));
+ const moments=raw.map(item=>({...item,a:coordinate(item.start),b:coordinate(item.end)}));
+ assert.deepEqual(raw.map(x=>[x.start.year,x.end.year]),[[1789,1799],[1799,1815],[1814,1830],[1820,1831],[1848,1849]]);
+ assert.equal(new Set(raw.map(x=>x.id)).size,5);
+ for(const [i,ending] of ['Rivoluzione-francese','Napoleone','Restaurazione','Moti-20-30','1849'].entries()){
+  const matching=lessons.filter(x=>x.cards.includes(moments[i].id));
+  assert.equal(matching.length,1);
+  assert.equal(matching[0].url,'https://gbprof.it/IV-anno/Storia/'+ending+'/');
+ }
+ const state={center:coordinate({year:1818,era:'CE'}),span:100,mode:'subjects',region:'Europa e Mediterraneo'};
+ const $=()=>({value:''}),scroller={};
+ const vmContext={state,moments,epochs:[],subjects:[],coordinate,$,scroller,stop(){},closeDetail(){},setMode(mode){state.mode=mode},announce(){}};
+ const api=vm.runInNewContext(js.split('\n').find(l=>l.startsWith('const MOMENT_TYPE'))+'\n'+js.slice(js.indexOf('function focusRevolutions'),js.indexOf('function rebuild'))+';({activeItems,focusRevolutions})',vmContext);
+ assert.equal(api.activeItems().length,5);state.span=4000;assert.equal(api.activeItems().length,0);
+ state.span=100;state.region='Asia orientale';assert.equal(api.activeItems().length,0);
+ state.mode='epochs';api.focusRevolutions();assert.equal(api.activeItems().length,5);
+ assert.match(js,/location.hash==='#1789-1849'/);
+ assert.match(read('index.html'),/id="revolutions"/);
 });

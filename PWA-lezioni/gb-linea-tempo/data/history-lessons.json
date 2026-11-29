@@ -449,7 +449,8 @@
     "year": "IV",
     "order": 1789,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "rivoluzione-francese"
     ]
   },
   {
@@ -458,7 +459,8 @@
     "year": "IV",
     "order": 1796,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "eta-napoleonica"
     ]
   },
   {
@@ -467,7 +469,8 @@
     "year": "IV",
     "order": 1814,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "restaurazione"
     ]
   },
   {
@@ -476,7 +479,8 @@
     "year": "IV",
     "order": 1820,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "moti-1820-1831"
     ]
   },
   {
@@ -494,7 +498,8 @@
     "year": "IV",
     "order": 1848,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "rivoluzioni-1848"
     ]
   },
   {
