@@ -1536,5 +1536,27 @@
     "manifestName": "Vittorio Alfieri — Tragedia e libertà",
     "manifestVerified": true,
     "immagineAssociata": "assets/portraits/alfieri.webp"
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Rinascimento/index.html",
+    "title": "Rinascimento — La forma e la crisi · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Rinascimento/#machiavelli",
+    "id": "iii-anno-letteratura-rinascimento-index-html-machiavelli",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "machiavelli",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Rinascimento — La forma e la crisi · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Rinascimento/manifest.webmanifest",
+    "manifestName": "Rinascimento — La forma e la crisi",
+    "manifestVerified": true,
+    "immagineAssociata": null,
+    "fragmentVerified": "machiavelli"
   }
 ]

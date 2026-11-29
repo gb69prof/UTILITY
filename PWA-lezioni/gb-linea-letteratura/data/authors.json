@@ -589,7 +589,9 @@
     "notaDate": "",
     "immagine": "assets/portraits/machiavelli.webp",
     "imageAlt": "Ritratto di Niccolò Machiavelli",
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-rinascimento-index-html-machiavelli"
+    ],
     "livelloImportanza": 2,
     "timelineStart": 1469,
     "timelineEnd": 1527,

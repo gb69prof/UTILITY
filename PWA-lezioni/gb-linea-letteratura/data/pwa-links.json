@@ -690,5 +690,17 @@
     "immagine": null,
     "checkedAt": "2026-11-29",
     "fragment": "opera/prevert/ragazzi-che-si-amano"
+  },
+  {
+    "id": "iii-anno-letteratura-rinascimento-index-html-machiavelli",
+    "entity": "machiavelli",
+    "repository": "III-anno",
+    "path": "Letteratura/Rinascimento/index.html",
+    "url": "https://gbprof.it/III-anno/Letteratura/Rinascimento/#machiavelli",
+    "titolo": "Machiavelli · Lezione nel percorso Rinascimento",
+    "tipo": "opera",
+    "immagine": null,
+    "checkedAt": "2026-11-29",
+    "fragment": "machiavelli"
   }
 ]
