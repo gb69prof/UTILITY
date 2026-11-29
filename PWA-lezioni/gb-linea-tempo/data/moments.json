@@ -78,5 +78,85 @@
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
+  },
+  {
+    "id": "risorgimento-unita-italia",
+    "name": "Risorgimento e Unità d’Italia",
+    "start": {
+      "year": 1849,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1871,
+      "era": "CE"
+    },
+    "history": "Dalle conseguenze del 1848–1849 a Roma capitale, passando per le guerre, la diplomazia e la proclamazione del Regno nel 1861.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "destra-storica",
+    "name": "Destra storica",
+    "start": {
+      "year": 1861,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1876,
+      "era": "CE"
+    },
+    "history": "La costruzione dello Stato unitario: amministrazione, finanze, infrastrutture e conflitti sociali.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "bismarck-unita-tedesca",
+    "name": "Bismarck e l’unità tedesca",
+    "start": {
+      "year": 1862,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1871,
+      "era": "CE"
+    },
+    "history": "Dalla nomina di Bismarck a ministro-presidente della Prussia alla proclamazione del Reich. La lezione ricostruisce anche le premesse e il consolidamento successivo.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "sinistra-storica",
+    "name": "Sinistra storica",
+    "start": {
+      "year": 1876,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1887,
+      "era": "CE"
+    },
+    "history": "Riforme scolastiche ed elettorali, trasformismo e nuovi indirizzi economici e coloniali.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "crispi-crisi-fine-secolo",
+    "name": "Crispi e la crisi di fine secolo",
+    "start": {
+      "year": 1887,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1901,
+      "era": "CE"
+    },
+    "history": "Dalle riforme e dai conflitti dell’età crispina alla crisi di fine secolo e alla svolta del 1901.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
   }
 ]

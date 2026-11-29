@@ -509,7 +509,8 @@
     "order": 1848,
     "cards": [
       "contemporanea",
-      "italia"
+      "italia",
+      "risorgimento-unita-italia"
     ]
   },
   {
@@ -519,7 +520,8 @@
     "order": 1861,
     "cards": [
       "contemporanea",
-      "italia"
+      "italia",
+      "destra-storica"
     ]
   },
   {
@@ -528,7 +530,8 @@
     "year": "IV",
     "order": 1862,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "bismarck-unita-tedesca"
     ]
   },
   {
@@ -547,7 +550,8 @@
     "order": 1876,
     "cards": [
       "contemporanea",
-      "italia"
+      "italia",
+      "sinistra-storica"
     ]
   },
   {
@@ -557,7 +561,8 @@
     "order": 1887,
     "cards": [
       "contemporanea",
-      "italia"
+      "italia",
+      "crispi-crisi-fine-secolo"
     ]
   }
 ]
