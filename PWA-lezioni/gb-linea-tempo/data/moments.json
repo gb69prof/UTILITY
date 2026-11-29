@@ -304,6 +304,86 @@
     "color": "#825942"
   },
   {
+    "id": "lenta-liberta-religiosa",
+    "name": "La lenta libertà religiosa",
+    "start": {
+      "year": 1555,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1791,
+      "era": "CE"
+    },
+    "history": "Dalla pace di Augusta alle prime garanzie rivoluzionarie di fine Settecento: dalla convivenza fra confessioni alla libertà di coscienza. La lezione apre anche un confronto con i diritti del Novecento.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "guerre-religione-francia",
+    "name": "Guerre di religione in Francia",
+    "start": {
+      "year": 1562,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1598,
+      "era": "CE"
+    },
+    "history": "Dall’inizio delle guerre fra cattolici e ugonotti all’editto di Nantes, che riconobbe ai protestanti una tolleranza limitata.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "rivolta-paesi-bassi",
+    "name": "Rivolta dei Paesi Bassi",
+    "start": {
+      "year": 1566,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1648,
+      "era": "CE"
+    },
+    "history": "Dalle proteste e dall’iconoclastia del 1566 al riconoscimento spagnolo delle Province Unite nel 1648. Il 1568 è l’inizio convenzionale della guerra.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "nascita-province-unite",
+    "name": "Nascita delle Province Unite",
+    "start": {
+      "year": 1579,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1588,
+      "era": "CE"
+    },
+    "history": "Dall’Unione di Utrecht alla formazione della repubblica, passando per l’Atto di abiura del 1581. La lezione segue anche il riconoscimento del 1648 e gli sviluppi successivi.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "guerra-trentanni",
+    "name": "Guerra dei Trent’anni",
+    "start": {
+      "year": 1618,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1648,
+      "era": "CE"
+    },
+    "history": "Dalla rivolta boema alle paci di Vestfalia: il conflitto coinvolse le confessioni, gli Stati dell’Impero e le maggiori potenze europee.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "rivoluzione-francese",
     "name": "Rivoluzione francese",
     "start": {

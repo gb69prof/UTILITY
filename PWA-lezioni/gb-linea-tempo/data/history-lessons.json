@@ -318,7 +318,8 @@
     "year": "III",
     "order": 1500,
     "cards": [
-      "moderna"
+      "moderna",
+      "rivolta-paesi-bassi"
     ]
   },
   {
@@ -327,7 +328,8 @@
     "year": "III",
     "order": 1500,
     "cards": [
-      "moderna"
+      "moderna",
+      "nascita-province-unite"
     ]
   },
   {
@@ -346,7 +348,8 @@
     "year": "III",
     "order": 1500,
     "cards": [
-      "moderna"
+      "moderna",
+      "lenta-liberta-religiosa"
     ]
   },
   {
@@ -355,7 +358,8 @@
     "year": "III",
     "order": 1562,
     "cards": [
-      "moderna"
+      "moderna",
+      "guerre-religione-francia"
     ]
   },
   {
@@ -374,7 +378,8 @@
     "order": 1618,
     "cards": [
       "moderna",
-      "sacro-impero"
+      "sacro-impero",
+      "guerra-trentanni"
     ]
   },
   {
