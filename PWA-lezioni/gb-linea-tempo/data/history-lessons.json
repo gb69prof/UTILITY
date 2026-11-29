@@ -1,0 +1,558 @@
+[
+  {
+    "title": "Le civiltà fluviali",
+    "url": "https://gbprof.it/I-anno/Storia/civilta-fluviali/",
+    "year": "I",
+    "order": -4000,
+    "cards": [
+      "prime-civilta",
+      "sumeri",
+      "egizi"
+    ]
+  },
+  {
+    "title": "Creta e Micene",
+    "url": "https://gbprof.it/I-anno/Storia/Cnosso-Micene-Lezioni/",
+    "year": "I",
+    "order": -2000,
+    "cards": [
+      "prime-civilta",
+      "minoici",
+      "micenei"
+    ]
+  },
+  {
+    "title": "Sparta: società e cultura",
+    "url": "https://gbprof.it/I-anno/Storia/Sparta/",
+    "year": "I",
+    "order": -800,
+    "cards": [
+      "antichita",
+      "greci"
+    ]
+  },
+  {
+    "title": "Atene: cittadini e democrazia",
+    "url": "https://gbprof.it/I-anno/Storia/Atene/",
+    "year": "I",
+    "order": -800,
+    "cards": [
+      "antichita",
+      "greci"
+    ]
+  },
+  {
+    "title": "Cesare e Augusto",
+    "url": "https://gbprof.it/II-anno/Storia/cesare-e-augusto/index.html",
+    "year": "II",
+    "order": -200,
+    "cards": [
+      "antichita",
+      "repubblica-romana",
+      "impero-romano"
+    ]
+  },
+  {
+    "title": "Il potere e il sangue",
+    "url": "https://gbprof.it/II-anno/Storia/il-potere-e-il-sangue/index.html",
+    "year": "II",
+    "order": -44,
+    "cards": [
+      "antichita",
+      "repubblica-romana",
+      "impero-romano"
+    ]
+  },
+  {
+    "title": "Roma: il potere, l’esercito, la crisi",
+    "url": "https://gbprof.it/II-anno/Storia/roma-potere-esercito-crisi/index.html",
+    "year": "II",
+    "order": 69,
+    "cards": [
+      "antichita",
+      "impero-romano"
+    ]
+  },
+  {
+    "title": "Roma cambia volto",
+    "url": "https://gbprof.it/II-anno/Storia/diocleziano-e-costantino/index.html",
+    "year": "II",
+    "order": 200,
+    "cards": [
+      "antichita",
+      "impero-romano",
+      "bizantini"
+    ]
+  },
+  {
+    "title": "La Chiesa e il papato",
+    "url": "https://gbprof.it/III-anno/storia/Chiesa-Papato/",
+    "year": "III",
+    "order": 300,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "Il mondo che cambiò volto",
+    "url": "https://gbprof.it/II-anno/Storia/da-costantino-a-carlo-magno/index.html",
+    "year": "II",
+    "order": 337,
+    "cards": [
+      "antichita",
+      "medioevo",
+      "impero-romano",
+      "bizantini",
+      "carolingi"
+    ]
+  },
+  {
+    "title": "Comprendere il mondo medievale",
+    "url": "https://gbprof.it/III-anno/storia/Mondo-medievale/",
+    "year": "III",
+    "order": 400,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "Musulmani e cristiani",
+    "url": "https://gbprof.it/III-anno/storia/Musulmani-cristiani/",
+    "year": "III",
+    "order": 600,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "Il sistema feudale",
+    "url": "https://gbprof.it/III-anno/storia/Sistema-feudale/",
+    "year": "III",
+    "order": 800,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "La lotta per le investiture",
+    "url": "https://gbprof.it/III-anno/storia/Lotta-investiture/",
+    "year": "III",
+    "order": 1000,
+    "cards": [
+      "medioevo",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "Le Crociate",
+    "url": "https://gbprof.it/III-anno/storia/Crociate/",
+    "year": "III",
+    "order": 1000,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "Canossa",
+    "url": "https://gbprof.it/III-anno/storia/Canossa/",
+    "year": "III",
+    "order": 1077,
+    "cards": [
+      "medioevo",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "Federico Barbarossa",
+    "url": "https://gbprof.it/III-anno/storia/Barbarossa/",
+    "year": "III",
+    "order": 1100,
+    "cards": [
+      "medioevo",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "Firenze dal comune al principato",
+    "url": "https://gbprof.it/III-anno/storia/Firenze/",
+    "year": "III",
+    "order": 1100,
+    "cards": [
+      "medioevo",
+      "moderna",
+      "rinascimento"
+    ]
+  },
+  {
+    "title": "Federico II",
+    "url": "https://gbprof.it/III-anno/storia/Federico-II/",
+    "year": "III",
+    "order": 1200,
+    "cards": [
+      "medioevo",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "Il palazzo di Federico II a Foggia",
+    "url": "https://gbprof.it/III-anno/storia/Palazzo-Federico-II-Foggia/",
+    "year": "III",
+    "order": 1200,
+    "cards": [
+      "medioevo",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "La guerra dei Cent’anni",
+    "url": "https://gbprof.it/III-anno/storia/Guerra-Centanni/",
+    "year": "III",
+    "order": 1337,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "La peste del Trecento",
+    "url": "https://gbprof.it/III-anno/storia/Peste-Trecento/",
+    "year": "III",
+    "order": 1347,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "La nascita della modernità",
+    "url": "https://gbprof.it/III-anno/storia/Nascita-modernita/",
+    "year": "III",
+    "order": 1400,
+    "cards": [
+      "medioevo",
+      "moderna",
+      "rinascimento"
+    ]
+  },
+  {
+    "title": "La scoperta delle Americhe",
+    "url": "https://gbprof.it/III-anno/storia/Scoperte-geografiche/",
+    "year": "III",
+    "order": 1400,
+    "cards": [
+      "moderna",
+      "aztechi",
+      "inca"
+    ]
+  },
+  {
+    "title": "Giovanna d’Arco",
+    "url": "https://gbprof.it/III-anno/storia/Giovanna-Arco/",
+    "year": "III",
+    "order": 1400,
+    "cards": [
+      "medioevo"
+    ]
+  },
+  {
+    "title": "Le prime guerre d’Italia",
+    "url": "https://gbprof.it/III-anno/storia/Prime-guerre-Italia/",
+    "year": "III",
+    "order": 1494,
+    "cards": [
+      "moderna",
+      "rinascimento"
+    ]
+  },
+  {
+    "title": "Riforma e Controriforma",
+    "url": "https://gbprof.it/III-anno/storia/Riforma-Controriforma/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "Carlo V",
+    "url": "https://gbprof.it/III-anno/storia/Carlo-V-guerre-Italia/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna",
+      "sacro-impero",
+      "rinascimento"
+    ]
+  },
+  {
+    "title": "La rivolta dei Paesi Bassi",
+    "url": "https://gbprof.it/III-anno/storia/Rivolta-Paesi-Bassi/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "Le Province Unite",
+    "url": "https://gbprof.it/III-anno/storia/Province-Unite/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La Prussia dal ducato al regno",
+    "url": "https://gbprof.it/III-anno/storia/Prussia/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "La lenta libertà religiosa",
+    "url": "https://gbprof.it/III-anno/storia/Liberta-religiosa/",
+    "year": "III",
+    "order": 1500,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "Le guerre di religione in Francia",
+    "url": "https://gbprof.it/III-anno/storia/Guerre-religione/",
+    "year": "III",
+    "order": 1562,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La peste del Seicento",
+    "url": "https://gbprof.it/III-anno/storia/Peste-Seicento/",
+    "year": "III",
+    "order": 1600,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La guerra dei Trent’anni",
+    "url": "https://gbprof.it/III-anno/storia/Guerra-Trentanni/",
+    "year": "III",
+    "order": 1618,
+    "cards": [
+      "moderna",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "La prima rivoluzione inglese",
+    "url": "https://gbprof.it/III-anno/storia/Prima-rivoluzione-inglese/",
+    "year": "III",
+    "order": 1640,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La seconda rivoluzione inglese",
+    "url": "https://gbprof.it/III-anno/storia/Seconda-rivoluzione-inglese/",
+    "year": "III",
+    "order": 1688,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "Antico regime e Illuminismo",
+    "url": "https://gbprof.it/IV-anno/Storia/Ancien-regime-illuminismo/",
+    "year": "IV",
+    "order": 1700,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "Schiavitù e libertà",
+    "url": "https://gbprof.it/IV-anno/Storia/schiavitu-liberta/",
+    "year": "IV",
+    "order": 1700,
+    "cards": [
+      "moderna",
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "La guerra di successione spagnola",
+    "url": "https://gbprof.it/III-anno/storia/Successione-spagnola/",
+    "year": "III",
+    "order": 1701,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La guerra di successione polacca",
+    "url": "https://gbprof.it/III-anno/storia/Successione-polacca/",
+    "year": "III",
+    "order": 1733,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La guerra di successione austriaca",
+    "url": "https://gbprof.it/III-anno/storia/Successione-austriaca/",
+    "year": "III",
+    "order": 1740,
+    "cards": [
+      "moderna",
+      "sacro-impero"
+    ]
+  },
+  {
+    "title": "La guerra dei Sette anni",
+    "url": "https://gbprof.it/III-anno/storia/Guerra-sette-anni/",
+    "year": "III",
+    "order": 1756,
+    "cards": [
+      "moderna"
+    ]
+  },
+  {
+    "title": "La prima rivoluzione industriale",
+    "url": "https://gbprof.it/IV-anno/Storia/Prima-rivoluzione-industriale/",
+    "year": "IV",
+    "order": 1760,
+    "cards": [
+      "moderna",
+      "contemporanea",
+      "industrializzazione"
+    ]
+  },
+  {
+    "title": "La Rivoluzione americana",
+    "url": "https://gbprof.it/IV-anno/Storia/Rivoluzione-americana/",
+    "year": "IV",
+    "order": 1763,
+    "cards": [
+      "moderna",
+      "stati-uniti"
+    ]
+  },
+  {
+    "title": "La Rivoluzione francese",
+    "url": "https://gbprof.it/IV-anno/Storia/Rivoluzione-francese/",
+    "year": "IV",
+    "order": 1789,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "L’età napoleonica",
+    "url": "https://gbprof.it/IV-anno/Storia/Napoleone/",
+    "year": "IV",
+    "order": 1796,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "La Restaurazione",
+    "url": "https://gbprof.it/IV-anno/Storia/Restaurazione/",
+    "year": "IV",
+    "order": 1814,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "I moti del 1820-1831",
+    "url": "https://gbprof.it/IV-anno/Storia/Moti-20-30/",
+    "year": "IV",
+    "order": 1820,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "Le ideologie politiche italiane",
+    "url": "https://gbprof.it/IV-anno/Storia/ideologie/",
+    "year": "IV",
+    "order": 1820,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "Le rivoluzioni del 1848-1849",
+    "url": "https://gbprof.it/IV-anno/Storia/1849/",
+    "year": "IV",
+    "order": 1848,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "Il Risorgimento e l’Unità d’Italia",
+    "url": "https://gbprof.it/IV-anno/Storia/Unita/",
+    "year": "IV",
+    "order": 1848,
+    "cards": [
+      "contemporanea",
+      "italia"
+    ]
+  },
+  {
+    "title": "La Destra storica",
+    "url": "https://gbprof.it/IV-anno/Storia/Destra-storica/",
+    "year": "IV",
+    "order": 1861,
+    "cards": [
+      "contemporanea",
+      "italia"
+    ]
+  },
+  {
+    "title": "Bismarck e l’unità tedesca",
+    "url": "https://gbprof.it/IV-anno/Storia/Bismarck/",
+    "year": "IV",
+    "order": 1862,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "L’Europa di fine Ottocento",
+    "url": "https://gbprof.it/IV-anno/Storia/Europa-fine-Ottocento/",
+    "year": "IV",
+    "order": 1870,
+    "cards": [
+      "contemporanea"
+    ]
+  },
+  {
+    "title": "La Sinistra storica",
+    "url": "https://gbprof.it/IV-anno/Storia/Sinistra-storica/",
+    "year": "IV",
+    "order": 1876,
+    "cards": [
+      "contemporanea",
+      "italia"
+    ]
+  },
+  {
+    "title": "Crispi e la crisi di fine secolo",
+    "url": "https://gbprof.it/IV-anno/Storia/Crispi/",
+    "year": "IV",
+    "order": 1887,
+    "cards": [
+      "contemporanea",
+      "italia"
+    ]
+  }
+]

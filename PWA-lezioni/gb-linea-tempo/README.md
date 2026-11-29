@@ -45,3 +45,8 @@ Per aggiungere una scheda: creare un ID unico, date positive con era oppure BP, 
 - Layout, spazio utilizzabile della timeline e contenimento del pannello verificati nei viewport desktop 1440×900, iPad orizzontale 1180×820, iPad verticale 820×1180 e telefono 390×844.
 - Trascinamento con mouse reale verificato tramite browser; trascinamento touch, pinch e trackpad verificati con eventi simulati. Anche la vista Epoche è stata controllata nel browser.
 - Cache pronta confermata nel browser; comportamento senza rete verificato nei test simulati del service worker. Non è stata eseguita una prova su Safari o iPad fisico.
+
+
+## Collegamenti alle lezioni di Storia
+
+`data/history-lessons.json` è il catalogo dei collegamenti diretti. Una sola voce per URL canonico pubblicato, con titolo, anno di corso, chiave numerica `order` per l’ordinamento (negativa prima di Cristo, positiva dopo Cristo; indica l’inizio del percorso, non un dato mostrato all’utente) e ID delle schede pertinenti in `cards`. Usare gli indici pubblici di Storia come fonti, controllare dalla pagina effettiva che sia una lezione o un approfondimento e non un segnaposto, e ordinare le voci per `order`. Non creare nuovi periodi o schede solo per collocare un link: se non esiste una scheda tematica adatta, usare la scheda dell’epoca pertinente. Non rimuovere un collegamento per un singolo errore temporaneo. Aggiornare `CACHE` nel service worker a ogni modifica e lanciare i test prima di pubblicare.
