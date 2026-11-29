@@ -22,6 +22,16 @@
     ]
   },
   {
+    "title": "Il palazzo di Micene in 3D",
+    "url": "https://gbprof.it/I-anno/Storia/Cnosso-Micene/",
+    "year": "I",
+    "order": -1250,
+    "cards": [
+      "micenei",
+      "palazzo-micene-1250"
+    ]
+  },
+  {
     "title": "Sparta: società e cultura",
     "url": "https://gbprof.it/I-anno/Storia/Sparta/",
     "year": "I",
@@ -140,7 +150,8 @@
     "order": 1000,
     "cards": [
       "medioevo",
-      "sacro-impero"
+      "sacro-impero",
+      "lotta-investiture"
     ]
   },
   {
@@ -149,7 +160,8 @@
     "year": "III",
     "order": 1000,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "crociate"
     ]
   },
   {
@@ -159,7 +171,8 @@
     "order": 1077,
     "cards": [
       "medioevo",
-      "sacro-impero"
+      "sacro-impero",
+      "canossa"
     ]
   },
   {
@@ -169,7 +182,8 @@
     "order": 1100,
     "cards": [
       "medioevo",
-      "sacro-impero"
+      "sacro-impero",
+      "federico-barbarossa"
     ]
   },
   {
@@ -190,7 +204,8 @@
     "order": 1200,
     "cards": [
       "medioevo",
-      "sacro-impero"
+      "sacro-impero",
+      "federico-ii"
     ]
   },
   {
@@ -200,7 +215,8 @@
     "order": 1200,
     "cards": [
       "medioevo",
-      "sacro-impero"
+      "sacro-impero",
+      "federico-ii"
     ]
   },
   {
@@ -209,7 +225,8 @@
     "year": "III",
     "order": 1337,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "guerra-centanni"
     ]
   },
   {
@@ -218,7 +235,8 @@
     "year": "III",
     "order": 1347,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "peste-trecento"
     ]
   },
   {

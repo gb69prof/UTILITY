@@ -1,5 +1,133 @@
 [
   {
+    "id": "palazzo-micene-1250",
+    "name": "Il palazzo di Micene in 3D",
+    "start": {
+      "year": 1250,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 1250,
+      "era": "BCE"
+    },
+    "history": "Visita didattica al palazzo ricostruito come poteva apparire intorno al 1250 a.C. Le schede distinguono i reperti dalle ipotesi ricostruttive.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "lotta-investiture",
+    "name": "Lotta per le investiture",
+    "start": {
+      "year": 1075,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1122,
+      "era": "CE"
+    },
+    "history": "Dallo scontro fra Gregorio VII ed Enrico IV al concordato di Worms. La lezione ricostruisce anche le premesse.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "canossa",
+    "name": "Canossa",
+    "start": {
+      "year": 1077,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1077,
+      "era": "CE"
+    },
+    "history": "Enrico IV ottenne da Gregorio VII la revoca della scomunica, senza risolvere la lotta per le investiture.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "crociate",
+    "name": "Crociate",
+    "start": {
+      "year": 1096,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1291,
+      "era": "CE"
+    },
+    "history": "Dalla partenza della prima crociata alla caduta di Acri. La lezione risale all’appello di Clermont del 1095.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "federico-barbarossa",
+    "name": "Federico Barbarossa",
+    "start": {
+      "year": 1152,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1190,
+      "era": "CE"
+    },
+    "history": "Dall’elezione a re dei Romani alla morte durante la terza crociata, passando per il conflitto con i comuni italiani.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "federico-ii",
+    "name": "Federico II e il suo palazzo a Foggia",
+    "start": {
+      "year": 1220,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1250,
+      "era": "CE"
+    },
+    "history": "Dall’incoronazione imperiale alla morte. Il palazzo voluto a Foggia nel 1223 offre un approfondimento locale.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "guerra-centanni",
+    "name": "Guerra dei Cent’anni",
+    "start": {
+      "year": 1337,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1453,
+      "era": "CE"
+    },
+    "history": "Le guerre tra le corone di Francia e Inghilterra e le trasformazioni politiche e militari che ne seguirono.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "peste-trecento",
+    "name": "Peste del Trecento",
+    "start": {
+      "year": 1347,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1353,
+      "era": "CE"
+    },
+    "history": "La prima grande ondata di peste in Europa e le sue conseguenze demografiche e sociali.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "rivoluzione-francese",
     "name": "Rivoluzione francese",
     "start": {
