@@ -49,29 +49,6 @@
   },
   {
     "repo": "III-anno",
-    "path": "Letteratura/Eloisa-Abelardo/index.html",
-    "title": "Eloisa e Abelardo — Le lettere che non obbediscono",
-    "manifests": [
-      "<link rel=\"manifest\" href=\"manifest.webmanifest\">"
-    ],
-    "images": [
-      "<img class=\"hero-image\" src=\"assets/images/01-scuola-parigi.webp\" alt=\"Ricostruzione artistica: Eloisa e Abelardo discutono su un codice aperto nella Parigi del primo XII secolo\">",
-      "<img id=\"map-large\" src=\"assets/maps/01-mondo.svg\" alt=\"\">"
-    ],
-    "url": "https://gbprof.it/III-anno/Letteratura/Eloisa-Abelardo/",
-    "id": "iii-anno-letteratura-eloisa-abelardo",
-    "checkedAt": "2026-09-12",
-    "mapping": null,
-    "status": 200,
-    "publicTitle": "Eloisa e Abelardo — Le lettere che non obbediscono",
-    "titleMatches": true,
-    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Eloisa-Abelardo/manifest.webmanifest",
-    "manifestName": "Eloisa e Abelardo — Le lettere che non obbediscono",
-    "manifestVerified": true,
-    "immagineAssociata": null
-  },
-  {
-    "repo": "III-anno",
     "path": "Letteratura/Lezioni/Contrasto-/index.html",
     "title": "Rosa fresca aulentissima · L’amore cortese scende in strada",
     "manifests": [
@@ -1094,5 +1071,470 @@
     "manifestName": "Elio Vittorini · Il mondo offeso e la forma",
     "manifestVerified": true,
     "immagineAssociata": "assets/portraits/vittorini.webp"
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Eloisa-Abelardo/index.html",
+    "title": "Eloisa e Abelardo — Le lettere che non obbediscono",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Eloisa-Abelardo/",
+    "id": "iii-anno-letteratura-eloisa-abelardo-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "eloisa-abelardo",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Eloisa e Abelardo — Le lettere che non obbediscono",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Eloisa-Abelardo/manifest.webmanifest",
+    "manifestName": "Eloisa e Abelardo — Le lettere che non obbediscono",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Lingua/index.html",
+    "title": "Alle origini dell'italiano — gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Lingua/",
+    "id": "iii-anno-letteratura-lingua-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "origini-italiano",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "Alle origini dell'italiano — gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Lingua/manifest.webmanifest",
+    "manifestName": "Alle origini dell'italiano — gbprof e Libera",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/amor-sacro-amor-profano/index.html",
+    "title": "Amor sacro e amor profano · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/amor-sacro-amor-profano/",
+    "id": "iii-anno-letteratura-amor-sacro-amor-profano-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "amor-sacro-profano",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "Amor sacro e amor profano · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/amor-sacro-amor-profano/manifest.webmanifest",
+    "manifestName": "Amor sacro e amor profano · gbprof",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Petrarca/index.html",
+    "title": "Petrarca — L'io diviso · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Petrarca/",
+    "id": "iii-anno-letteratura-petrarca-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "petrarca",
+      "autore"
+    ],
+    "status": 200,
+    "publicTitle": "Petrarca — L'io diviso · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Petrarca/manifest.webmanifest",
+    "manifestName": "Petrarca — L'io diviso",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Boccaccio/index.html",
+    "title": "Boccaccio — Il mondo in cento storie · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Boccaccio/",
+    "id": "iii-anno-letteratura-boccaccio-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "boccaccio",
+      "autore"
+    ],
+    "status": 200,
+    "publicTitle": "Boccaccio — Il mondo in cento storie · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Boccaccio/manifest.webmanifest",
+    "manifestName": "Boccaccio — Il mondo in cento storie",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Umanesimo/index.html",
+    "title": "Umanesimo — Imparare di nuovo l'uomo · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Umanesimo/",
+    "id": "iii-anno-letteratura-umanesimo-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "umanesimo",
+      "corrente"
+    ],
+    "status": 200,
+    "publicTitle": "Umanesimo — Imparare di nuovo l'uomo · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Umanesimo/manifest.webmanifest",
+    "manifestName": "Umanesimo — Imparare di nuovo l'uomo",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Rinascimento/index.html",
+    "title": "Rinascimento — La forma e la crisi · gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Rinascimento/",
+    "id": "iii-anno-letteratura-rinascimento-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "rinascimento",
+      "corrente"
+    ],
+    "status": 200,
+    "publicTitle": "Rinascimento — La forma e la crisi · gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Rinascimento/manifest.webmanifest",
+    "manifestName": "Rinascimento — La forma e la crisi",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Ariosto/index.html",
+    "title": "Ludovico Ariosto — gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Ariosto/",
+    "id": "iii-anno-letteratura-ariosto-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "ariosto",
+      "autore"
+    ],
+    "status": 200,
+    "publicTitle": "Ludovico Ariosto — gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Ariosto/manifest.webmanifest",
+    "manifestName": "Ludovico Ariosto — gbprof e Libera",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "III-anno",
+    "path": "Letteratura/Tasso/index.html",
+    "title": "Torquato Tasso — gbprof e Libera",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/III-anno/Letteratura/Tasso/",
+    "id": "iii-anno-letteratura-tasso-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "tasso",
+      "autore"
+    ],
+    "status": 200,
+    "publicTitle": "Torquato Tasso — gbprof e Libera",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/III-anno/Letteratura/Tasso/manifest.webmanifest",
+    "manifestName": "Torquato Tasso — gbprof e Libera",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/Settecento-illuminista/tre-autori/index.html",
+    "title": "Dal mondo dei ceti alla nuova società · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/Settecento-illuminista/tre-autori/",
+    "id": "iv-anno-letteratura-settecento-illuminista-tre-autori-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "illuminismo",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "Dal mondo dei ceti alla nuova società · gbprof",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/IV-anno/Letteratura/Settecento-illuminista/tre-autori/manifest.webmanifest",
+    "manifestName": "Dal mondo dei ceti alla nuova società — Parini Alfieri Goldoni",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/Officina-Foscolo/index.html",
+    "title": "L’Officina di Foscolo — Atlante delle opere",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/Officina-Foscolo/",
+    "id": "iv-anno-letteratura-officina-foscolo-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "foscolo",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "L’Officina di Foscolo — Atlante delle opere",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/IV-anno/Letteratura/Officina-Foscolo/manifest.webmanifest",
+    "manifestName": "L’Officina di Foscolo",
+    "manifestVerified": true,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/Ottocento_letterario.html",
+    "title": "Ottocento letterario · Manuale di letteratura italiana",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/Ottocento_letterario.html",
+    "id": "iv-anno-letteratura-ottocento-letterario-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "ottocento-letterario",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "Ottocento letterario · Manuale di letteratura italiana",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/natura-macchina/L'universo come una macchina.html",
+    "title": "L'universo come una macchina",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/natura-macchina/L%27universo%20come%20una%20macchina.html",
+    "id": "iv-anno-letteratura-natura-macchina-l-universo-come-una-macchina-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "natura-macchina",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "L'universo come una macchina",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Poesia/il-testo/l-infinito/mondo/index.html",
+    "title": "L’immagine del mondo · La poesia · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Poesia/il-testo/l-infinito/mondo/",
+    "id": "ii-anno-poesia-il-testo-l-infinito-mondo-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "l-infinito",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "L’immagine del mondo · La poesia · gbprof",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Poesia/il-testo/l-infinito/poetica/index.html",
+    "title": "La poetica del vago e dell’indefinito · La poesia · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Poesia/il-testo/l-infinito/poetica/",
+    "id": "ii-anno-poesia-il-testo-l-infinito-poetica-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "l-infinito",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "La poetica del vago e dell’indefinito · La poesia · gbprof",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Poesia/il-testo/l-infinito/testo/index.html",
+    "title": "L’infinito di Leopardi · La poesia · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Poesia/il-testo/l-infinito/testo/",
+    "id": "ii-anno-poesia-il-testo-l-infinito-testo-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "l-infinito",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "L’infinito di Leopardi · La poesia · gbprof",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Poesia/il-testo/l-infinito/interpretazione/index.html",
+    "title": "Dalla siepe al mare · La poesia · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Poesia/il-testo/l-infinito/interpretazione/",
+    "id": "ii-anno-poesia-il-testo-l-infinito-interpretazione-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "l-infinito",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Dalla siepe al mare · La poesia · gbprof",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Poesia/immagine-del-mondo-e-la-poetica/index.html",
+    "title": "L’immagine del mondo e la poetica — La poesia · gbprof",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Poesia/immagine-del-mondo-e-la-poetica/",
+    "id": "ii-anno-poesia-immagine-del-mondo-e-la-poetica-index-html",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "leopardi",
+      "contesto"
+    ],
+    "status": 200,
+    "publicTitle": "L’immagine del mondo e la poetica — La poesia · gbprof",
+    "titleMatches": true,
+    "manifestUrl": null,
+    "manifestName": null,
+    "manifestVerified": false,
+    "immagineAssociata": null
+  },
+  {
+    "repo": "II-anno",
+    "path": "Antologia/index.html",
+    "title": "Un'antologia di domande",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Antologia/#autore/pirandello",
+    "id": "ii-anno-antologia-index-html-autore-pirandello",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "pirandello",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Un'antologia di domande",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/II-anno/Antologia/manifest.webmanifest",
+    "manifestName": "Un'antologia di domande",
+    "manifestVerified": true,
+    "immagineAssociata": null,
+    "fragmentVerified": "autore/pirandello"
+  },
+  {
+    "repo": "II-anno",
+    "path": "Antologia/index.html",
+    "title": "Un'antologia di domande",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Antologia/#opera/leopardi/infinito",
+    "id": "ii-anno-antologia-index-html-opera-leopardi-infinito",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "l-infinito",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Un'antologia di domande",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/II-anno/Antologia/manifest.webmanifest",
+    "manifestName": "Un'antologia di domande",
+    "manifestVerified": true,
+    "immagineAssociata": null,
+    "fragmentVerified": "opera/leopardi/infinito"
+  },
+  {
+    "repo": "II-anno",
+    "path": "Antologia/index.html",
+    "title": "Un'antologia di domande",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/II-anno/Antologia/#opera/prevert/ragazzi-che-si-amano",
+    "id": "ii-anno-antologia-index-html-opera-prevert-ragazzi-che-si-amano",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "ragazzi-prevert",
+      "opera"
+    ],
+    "status": 200,
+    "publicTitle": "Un'antologia di domande",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/II-anno/Antologia/manifest.webmanifest",
+    "manifestName": "Un'antologia di domande",
+    "manifestVerified": true,
+    "immagineAssociata": null,
+    "fragmentVerified": "opera/prevert/ragazzi-che-si-amano"
+  },
+  {
+    "repo": "IV-anno",
+    "path": "Letteratura/Alfieri/index.html",
+    "title": "Vittorio Alfieri | PWA didattica",
+    "manifests": [],
+    "images": [],
+    "url": "https://gbprof.it/IV-anno/Letteratura/Alfieri/",
+    "id": "iv-anno-letteratura-alfieri",
+    "checkedAt": "2026-11-29",
+    "mapping": [
+      "alfieri",
+      "autore"
+    ],
+    "status": 200,
+    "publicTitle": "Vittorio Alfieri | PWA didattica",
+    "titleMatches": true,
+    "manifestUrl": "https://gbprof.it/IV-anno/Letteratura/Alfieri/manifest.json",
+    "manifestName": "Vittorio Alfieri — Tragedia e libertà",
+    "manifestVerified": true,
+    "immagineAssociata": "assets/portraits/alfieri.webp"
   }
 ]

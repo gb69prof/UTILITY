@@ -323,7 +323,9 @@
     "notaDate": "",
     "immagine": "assets/portraits/petrarca.webp",
     "imageAlt": "Ritratto di Francesco Petrarca",
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-petrarca-index-html"
+    ],
     "livelloImportanza": 2,
     "timelineStart": 1304,
     "timelineEnd": 1374,
@@ -363,7 +365,9 @@
     "notaDate": "",
     "immagine": "assets/portraits/boccaccio.webp",
     "imageAlt": "Ritratto di Giovanni Boccaccio",
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-boccaccio-index-html"
+    ],
     "livelloImportanza": 2,
     "timelineStart": 1313,
     "timelineEnd": 1375,
@@ -625,7 +629,9 @@
     "notaDate": "",
     "immagine": "assets/portraits/ariosto.webp",
     "imageAlt": "Ritratto di Ludovico Ariosto",
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-ariosto-index-html"
+    ],
     "livelloImportanza": 2,
     "timelineStart": 1474,
     "timelineEnd": 1533,
@@ -768,7 +774,9 @@
     "notaDate": "",
     "immagine": "assets/portraits/tasso.webp",
     "imageAlt": "Ritratto di Torquato Tasso",
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-tasso-index-html"
+    ],
     "livelloImportanza": 2,
     "timelineStart": 1544,
     "timelineEnd": 1595,
@@ -965,7 +973,8 @@
     "imageAlt": "Ritratto di Carlo Goldoni — immagine didattica",
     "pwaLinks": [
       "iv-anno-letteratura-goldoni",
-      "iv-anno-letteratura-settecento-illuminista"
+      "iv-anno-letteratura-settecento-illuminista",
+      "iv-anno-letteratura-settecento-illuminista-tre-autori-index-html"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1707,
@@ -1005,7 +1014,8 @@
     "imageAlt": "Ritratto di Giuseppe Parini — immagine didattica",
     "pwaLinks": [
       "iv-anno-letteratura-parini",
-      "iv-anno-letteratura-settecento-illuminista"
+      "iv-anno-letteratura-settecento-illuminista",
+      "iv-anno-letteratura-settecento-illuminista-tre-autori-index-html"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1729,
@@ -1071,7 +1081,8 @@
     "imageAlt": "Ritratto di Vittorio Alfieri",
     "pwaLinks": [
       "iv-anno-letteratura-alfieri",
-      "iv-anno-letteratura-settecento-illuminista"
+      "iv-anno-letteratura-settecento-illuminista",
+      "iv-anno-letteratura-settecento-illuminista-tre-autori-index-html"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1749,
@@ -1142,7 +1153,9 @@
     "pwaLinks": [
       "iv-anno-letteratura-foscolo-gioco-3d",
       "iv-anno-letteratura-foscolo-testi",
-      "iv-anno-letteratura-foscolo"
+      "iv-anno-letteratura-foscolo",
+      "iv-anno-letteratura-officina-foscolo-index-html",
+      "iv-anno-letteratura-natura-macchina-l-universo-come-una-macchina-html"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1778,
@@ -1226,7 +1239,13 @@
     "pwaLinks": [
       "iv-anno-letteratura-leopardi-testi",
       "iv-anno-letteratura-leopardi",
-      "iv-anno-letteratura-colle-vulcano"
+      "iv-anno-letteratura-colle-vulcano",
+      "ii-anno-poesia-il-testo-l-infinito-mondo-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-poetica-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-testo-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-interpretazione-index-html",
+      "ii-anno-poesia-immagine-del-mondo-e-la-poetica-index-html",
+      "ii-anno-antologia-index-html-opera-leopardi-infinito"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1798,
@@ -1540,7 +1559,8 @@
     "immagine": "assets/portraits/pascoli.webp",
     "imageAlt": "Ritratto di Giovanni Pascoli",
     "pwaLinks": [
-      "v-anno-letteratura-pascoli"
+      "v-anno-letteratura-pascoli",
+      "ii-anno-poesia-immagine-del-mondo-e-la-poetica-index-html"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1855,
@@ -1684,7 +1704,8 @@
     "immagine": "assets/portraits/pirandello.webp",
     "imageAlt": "Ritratto di Luigi Pirandello — immagine didattica",
     "pwaLinks": [
-      "v-anno-letteratura-pirandello"
+      "v-anno-letteratura-pirandello",
+      "ii-anno-antologia-index-html-autore-pirandello"
     ],
     "livelloImportanza": 2,
     "timelineStart": 1867,

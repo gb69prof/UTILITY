@@ -26,11 +26,9 @@ Le fonti specifiche disponibili sono inoltre associate ai record degli autori. P
 
 `data/existing-pwa-map.json` conserva l'inventario: repository, percorso, titolo, URL pubblico, verifica del titolo e del manifest, eventuale associazione. `data/pwa-links.json` contiene soltanto i materiali collegati. Non si derivano pulsanti da nomi di directory senza verifica. I collegamenti si aprono in una nuova scheda.
 
-Gli indici dei repository possono indicare materiali non ancora esistenti. In III-anno le cartelle annunciate per Petrarca, Boccaccio, Machiavelli, Ariosto e Tasso non hanno una PWA verificata. Non vengono inseriti URL presunti. Dante dispone invece di `Dante-corpus` e `inferno`, fuori da Letteratura.
+Controllo del 29 novembre 2026: gli indici sono punti di partenza, non prova di disponibilità. Collegare lezioni pubbliche effettive, anche HTML senza manifest (formato `web`), distinguendole da PWA. Per le lezioni ad ancora serve anche prova della rotta, non il solo HTTP 200 della pagina ospite. Restano fuori i segnaposto, le attività non pertinenti e i percorsi privi di ancoraggio cronologico, fra cui l’epica classica del primo anno, fuori dall’asse della letteratura italiana. Il repertorio considera l’Antologia e la Poesia del secondo anno quando trattano un autore o testo identificabile.
 
-Materiali esaminati ma non collegati: Eloisa e Abelardo (antecedente del XII secolo, fuori dal catalogo autori); la precedente versione di Amor cortese in `Letteratura/Lezioni`; il corpus Illuminismo nella cartella `prova` (titolo pertinente ma collocazione di prova); Fallaci (PWA valida, autrice non compresa nel catalogo richiesto). I percorsi senza manifest e i materiali senza pagina iniziale completa non sono conteggiati come PWA.
-
-Non sono state trovate PWA autonome per Verismo e Decadentismo. Le opere e gli autori collegati restano distinti dalle correnti. Il contesto del Settecento illuminista è un approfondimento anche per Alfieri, non una sua PWA dedicata.
+Le voci `kind: "percorso"` in `data/movements.json` sono tappe didattiche, non correnti: aggiungerle quando una lezione non ha un autore, una corrente o una tappa specifica già riconoscibile sul grafico. Ogni tappa ha un’etichetta, un ancoraggio storico verificabile (anno singolo o arco), una nota per distinguere data del testo e data di pubblicazione, eventuali autori e il collegamento all’inventario. Non creare due tappe per lo stesso argomento: per esempio le quattro lezioni del secondo anno sull’Infinito sono riunite sotto il 1819. Mantieni intatti i record e gli ID esistenti. Per ogni aggiornamento rigenerare il service worker e verificare i test.
 
 ## Immagini
 

@@ -117,7 +117,9 @@
       "poliziano",
       "sannazaro"
     ],
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-umanesimo-index-html"
+    ],
     "notaDate": "Intervallo orientativo, non un confine assoluto."
   },
   {
@@ -167,7 +169,9 @@
       "guicciardini",
       "michelangelo"
     ],
-    "pwaLinks": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-rinascimento-index-html"
+    ],
     "notaDate": "Intervallo orientativo, non un confine assoluto."
   },
   {
@@ -304,7 +308,8 @@
       "beccaria"
     ],
     "pwaLinks": [
-      "iv-anno-letteratura-settecento-illuminista"
+      "iv-anno-letteratura-settecento-illuminista",
+      "iv-anno-letteratura-settecento-illuminista-tre-autori-index-html"
     ],
     "notaDate": "Intervallo orientativo, non un confine assoluto."
   },
@@ -647,5 +652,175 @@
     ],
     "pwaLinks": [],
     "notaDate": "Intervallo orientativo, non un confine assoluto. Categoria aperta sul presente."
+  },
+  {
+    "id": "origini-italiano",
+    "nome": "Alle origini dell’italiano",
+    "annoInizio": 960,
+    "annoFine": 1266,
+    "colore": "#805638",
+    "descrizioneBreve": "Dai primi documenti in volgare alla poesia della corte di Federico II.",
+    "autoriAssociati": [
+      "lentini"
+    ],
+    "pwaLinks": [
+      "iii-anno-letteratura-lingua-index-html"
+    ],
+    "notaDate": "Fascia di riferimento: dal Placito di Capua alla fine della corte sveva, non una data di nascita della lingua.",
+    "kind": "percorso",
+    "fonti": [
+      {
+        "titolo": "I placiti cassinesi – Treccani",
+        "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/percorsi/percorsi_3.html"
+      }
+    ]
+  },
+  {
+    "id": "eloisa-abelardo",
+    "nome": "Eloisa e Abelardo",
+    "annoInizio": 1101,
+    "annoFine": 1150,
+    "colore": "#805638",
+    "descrizioneBreve": "Il carteggio di Eloisa e Abelardo, un antecedente latino della cultura letteraria europea.",
+    "autoriAssociati": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-eloisa-abelardo-index-html"
+    ],
+    "notaDate": "Prima metà del XII secolo: inquadramento del percorso, non datazione delle singole lettere.",
+    "kind": "percorso",
+    "fonti": [
+      {
+        "titolo": "Epistolari d’amore – Treccani",
+        "url": "https://www.treccani.it/enciclopedia/epistolari-d-amore_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/"
+      }
+    ]
+  },
+  {
+    "id": "amor-cortese",
+    "nome": "Amor cortese",
+    "annoInizio": 1101,
+    "annoFine": 1300,
+    "colore": "#805638",
+    "descrizioneBreve": "Dai trovatori alle rielaborazioni italiane: desiderio, parola e responsabilità.",
+    "autoriAssociati": [
+      "lentini",
+      "dante"
+    ],
+    "pwaLinks": [
+      "iii-anno-letteratura-amor-cortese"
+    ],
+    "notaDate": "XII–XIII secolo: nuclei del percorso, con sviluppi anche successivi.",
+    "kind": "percorso"
+  },
+  {
+    "id": "amor-sacro-profano",
+    "nome": "Amor sacro e amor profano",
+    "annoInizio": 1201,
+    "annoFine": 1300,
+    "colore": "#805638",
+    "descrizioneBreve": "Nel Duecento, la parola d’amore attraversa la lauda religiosa e la lirica di corte.",
+    "autoriAssociati": [
+      "francesco",
+      "jacopone",
+      "lentini"
+    ],
+    "pwaLinks": [
+      "iii-anno-letteratura-amor-sacro-amor-profano-index-html"
+    ],
+    "notaDate": "XIII secolo: inquadramento didattico.",
+    "kind": "percorso"
+  },
+  {
+    "id": "fiore-rosa",
+    "nome": "Il fiore e la rosa nel Medioevo",
+    "annoInizio": 1201,
+    "annoFine": 1400,
+    "colore": "#805638",
+    "descrizioneBreve": "Simboli, devozione e letteratura di corte: come fiori e rose assumono significati diversi.",
+    "autoriAssociati": [],
+    "pwaLinks": [
+      "iii-anno-letteratura-fiore-rosa"
+    ],
+    "notaDate": "XIII–XIV secolo: fuoco letterario indicativo, non durata del simbolo.",
+    "kind": "percorso"
+  },
+  {
+    "id": "natura-macchina",
+    "nome": "Natura e macchina",
+    "annoInizio": 1601,
+    "annoFine": 1800,
+    "colore": "#805638",
+    "descrizioneBreve": "Dal mondo come meccanismo, fra Galileo, Cartesio e Newton, alle sue conseguenze per l’immagine moderna della natura.",
+    "autoriAssociati": [
+      "foscolo"
+    ],
+    "pwaLinks": [
+      "iv-anno-letteratura-natura-macchina-l-universo-come-una-macchina-html"
+    ],
+    "notaDate": "XVII–XVIII secolo: contesto culturale, non una corrente letteraria.",
+    "kind": "percorso"
+  },
+  {
+    "id": "ottocento-letterario",
+    "nome": "L’Ottocento letterario",
+    "annoInizio": 1801,
+    "annoFine": 1900,
+    "colore": "#805638",
+    "descrizioneBreve": "Quadro d’insieme del secolo, dalle poetiche d’inizio Ottocento alle trasformazioni postunitarie.",
+    "autoriAssociati": [
+      "manzoni",
+      "leopardi"
+    ],
+    "pwaLinks": [
+      "iv-anno-letteratura-ottocento-letterario-html"
+    ],
+    "notaDate": "Fascia del secolo, non i confini di una corrente.",
+    "kind": "percorso"
+  },
+  {
+    "id": "l-infinito",
+    "nome": "L’infinito",
+    "annoInizio": 1819,
+    "annoFine": 1819,
+    "colore": "#805638",
+    "descrizioneBreve": "La siepe, il silenzio e il mare: quattro tappe per leggere l’idillio di Leopardi, dalla sua immagine del mondo all’interpretazione dei versi.",
+    "autoriAssociati": [
+      "leopardi"
+    ],
+    "pwaLinks": [
+      "ii-anno-poesia-il-testo-l-infinito-mondo-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-poetica-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-testo-index-html",
+      "ii-anno-poesia-il-testo-l-infinito-interpretazione-index-html",
+      "ii-anno-antologia-index-html-opera-leopardi-infinito"
+    ],
+    "notaDate": "1819: composizione dell’idillio, non prima pubblicazione.",
+    "kind": "percorso",
+    "fonti": [
+      {
+        "titolo": "Manoscritto e composizione – Ministero della Cultura",
+        "url": "https://cultura.gov.it/comunicato/rai-mibact-duecento-anni-di-infinito-l-infinito-un-iniziativa-speciale-per-chiudere-il-bicentenario-della-poesia-leopardiana"
+      }
+    ]
+  },
+  {
+    "id": "ragazzi-prevert",
+    "nome": "I ragazzi che si amano",
+    "annoInizio": 1946,
+    "annoFine": 1946,
+    "colore": "#805638",
+    "descrizioneBreve": "Lettura della poesia francese di Jacques Prévert: lo sguardo dei passanti e il mondo appartato dei ragazzi.",
+    "autoriAssociati": [],
+    "pwaLinks": [
+      "ii-anno-antologia-index-html-opera-prevert-ragazzi-che-si-amano"
+    ],
+    "notaDate": "1946: edizione a stampa della canzone con musica di Joseph Kosma.",
+    "kind": "percorso",
+    "fonti": [
+      {
+        "titolo": "Catalogo della Bibliothèque nationale de France",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb47319448f"
+      }
+    ]
   }
 ]
