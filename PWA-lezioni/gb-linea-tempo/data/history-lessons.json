@@ -237,7 +237,8 @@
     "cards": [
       "medioevo",
       "moderna",
-      "rinascimento"
+      "rinascimento",
+      "firenze-repubblica-granducato"
     ]
   },
   {
@@ -448,7 +449,8 @@
     "year": "IV",
     "order": 1700,
     "cards": [
-      "moderna"
+      "moderna",
+      "antico-regime-illuminismo"
     ]
   },
   {
@@ -458,7 +460,8 @@
     "order": 1700,
     "cards": [
       "moderna",
-      "contemporanea"
+      "contemporanea",
+      "haiti-1791-1804"
     ]
   },
   {
@@ -535,6 +538,15 @@
     ]
   },
   {
+    "title": "Haiti 1791–1804",
+    "url": "https://gbprof.it/IV-anno/Storia/schiavitu-liberta/lezioni/07-haiti.html",
+    "year": "IV",
+    "order": 1791,
+    "cards": [
+      "haiti-1791-1804"
+    ]
+  },
+  {
     "title": "L’età napoleonica",
     "url": "https://gbprof.it/IV-anno/Storia/Napoleone/",
     "year": "IV",
@@ -570,7 +582,8 @@
     "year": "IV",
     "order": 1820,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "ideologie-politiche-italiane"
     ]
   },
   {
@@ -621,7 +634,8 @@
     "year": "IV",
     "order": 1870,
     "cards": [
-      "contemporanea"
+      "contemporanea",
+      "europa-fine-ottocento"
     ]
   },
   {

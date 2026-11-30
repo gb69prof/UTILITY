@@ -336,6 +336,22 @@
     "color": "#825942"
   },
   {
+    "id": "firenze-repubblica-granducato",
+    "name": "Firenze: dalla repubblica al granducato",
+    "start": {
+      "year": 1494,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1569,
+      "era": "CE"
+    },
+    "history": "Dalla cacciata dei Medici nel 1494 al granducato del 1569, passando per l’istituzione del ducato nel 1532. La lezione risale anche alle origini del comune fiorentino.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "carlo-v",
     "name": "Carlo V",
     "start": {
@@ -443,6 +459,22 @@
       "era": "CE"
     },
     "history": "Dall’Unione di Utrecht alla formazione della repubblica, passando per l’Atto di abiura del 1581. La lezione segue anche il riconoscimento del 1648 e gli sviluppi successivi.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "antico-regime-illuminismo",
+    "name": "Antico regime e Illuminismo",
+    "start": {
+      "year": 1601,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1800,
+      "era": "CE"
+    },
+    "history": "Un percorso sui secoli XVII e XVIII: privilegi di ceto, rappresentazione del potere e critica illuminista. Gli estremi indicano i due secoli trattati, non date di inizio e fine dell’Antico regime.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
@@ -624,6 +656,22 @@
     "color": "#825942"
   },
   {
+    "id": "haiti-1791-1804",
+    "name": "Rivoluzione haitiana",
+    "start": {
+      "year": 1791,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1804,
+      "era": "CE"
+    },
+    "history": "Dalla rivolta degli schiavi a Saint-Domingue all’indipendenza di Haiti. Il percorso più ampio collega questa vicenda alla schiavitù atlantica e alle contraddizioni dei diritti universali.",
+    "region": "Americhe",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "eta-napoleonica",
     "name": "Età napoleonica",
     "start": {
@@ -667,6 +715,22 @@
       "era": "CE"
     },
     "history": "Due ondate rivoluzionarie, nel 1820–1821 e nel 1830–1831, con rivendicazioni costituzionali e nazionali. La fascia racchiude entrambe, non una rivolta continua.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "ideologie-politiche-italiane",
+    "name": "Le ideologie politiche italiane",
+    "start": {
+      "year": 1831,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1848,
+      "era": "CE"
+    },
+    "history": "Il percorso «Quale Italia?» presenta le diverse idee di nazione, indipendenza e ordinamento politico in competizione nel Risorgimento.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
@@ -731,6 +795,22 @@
       "era": "CE"
     },
     "history": "Dalla nomina di Bismarck a ministro-presidente della Prussia alla proclamazione del Reich. La lezione ricostruisce anche le premesse e il consolidamento successivo.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "europa-fine-ottocento",
+    "name": "L’Europa di fine Ottocento",
+    "start": {
+      "year": 1871,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1905,
+      "era": "CE"
+    },
+    "history": "Il percorso «Europa e imperi» mette in relazione politica di massa e allargamento della partecipazione in Europa con l’espansione imperiale fuori dal continente.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
