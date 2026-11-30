@@ -48,6 +48,22 @@
     "color": "#825942"
   },
   {
+    "id": "liberta-dei-greci",
+    "name": "La libertà dei Greci",
+    "start": {
+      "year": 480,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 479,
+      "era": "BCE"
+    },
+    "history": "L’invasione persiana e la scelta di Temistocle, fra l’oracolo del «muro di legno» e Salamina, fanno da punto di partenza per distinguere la libertà personale, l’autonomia della polis e la partecipazione politica. La fascia indica il caso storico centrale; l’approfondimento va dall’epica arcaica ad Aristotele.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "sparta-societa",
     "name": "Sparta: società e cultura",
     "start": {
