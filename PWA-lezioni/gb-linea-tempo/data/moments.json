@@ -288,6 +288,22 @@
     "color": "#825942"
   },
   {
+    "id": "giovanna-arco",
+    "name": "Giovanna d’Arco",
+    "start": {
+      "year": 1429,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1431,
+      "era": "CE"
+    },
+    "history": "Da Orléans e dall’incoronazione di Carlo VII a Reims al processo e alla condanna a Rouen. La fascia indica gli anni della sua azione pubblica.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "approdo-colombo",
     "name": "L’approdo di Colombo",
     "start": {
@@ -347,6 +363,22 @@
       "era": "CE"
     },
     "history": "Dalle tesi di Lutero alla conclusione del Concilio di Trento. La fascia delimita il periodo centrale della lezione, non tutte le conseguenze delle riforme.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "prussia-ducato-regno",
+    "name": "La Prussia dal ducato al regno",
+    "start": {
+      "year": 1525,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1701,
+      "era": "CE"
+    },
+    "history": "Dalla nascita del ducato di Prussia all’incoronazione di Federico I: il legame con il Brandeburgo e la formazione di una nuova potenza.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
@@ -432,6 +464,22 @@
     "color": "#825942"
   },
   {
+    "id": "peste-seicento-nord",
+    "name": "La peste del Seicento in Italia settentrionale",
+    "start": {
+      "year": 1629,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1631,
+      "era": "CE"
+    },
+    "history": "L’epidemia nell’Italia settentrionale, la difficoltà di riconoscere il contagio e le accuse agli untori. La lezione distingue questa crisi dalla peste di Napoli del 1656.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "prima-rivoluzione-inglese",
     "name": "La prima rivoluzione inglese",
     "start": {
@@ -443,6 +491,22 @@
       "era": "CE"
     },
     "history": "Dalla convocazione del Lungo Parlamento alla Restaurazione degli Stuart: guerra civile dal 1642, esecuzione di Carlo I, repubblica e Protettorato.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "peste-napoli-1656",
+    "name": "La peste di Napoli del 1656",
+    "start": {
+      "year": 1656,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1656,
+      "era": "CE"
+    },
+    "history": "L’anno in cui la peste colpì Napoli. La lezione confronta questa crisi con quella dell’Italia settentrionale del 1629–1631.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
@@ -524,6 +588,22 @@
     },
     "history": "Dalla svolta delle alleanze europee alle paci di Parigi e Hubertusburg. La lezione ricostruisce anche le ostilità già iniziate in Nord America nel 1754.",
     "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "rivoluzione-americana",
+    "name": "Rivoluzione americana",
+    "start": {
+      "year": 1763,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1791,
+      "era": "CE"
+    },
+    "history": "Dalle tensioni dopo la guerra dei Sette anni al Bill of Rights. La fascia comprende premesse e assestamento costituzionale: la guerra d’indipendenza si svolse dal 1775 al 1783.",
+    "region": "Americhe",
     "type": "momento storico",
     "color": "#825942"
   },

@@ -311,7 +311,8 @@
     "year": "III",
     "order": 1400,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "giovanna-arco"
     ]
   },
   {
@@ -375,7 +376,8 @@
     "order": 1500,
     "cards": [
       "moderna",
-      "sacro-impero"
+      "sacro-impero",
+      "prussia-ducato-regno"
     ]
   },
   {
@@ -404,7 +406,9 @@
     "year": "III",
     "order": 1600,
     "cards": [
-      "moderna"
+      "moderna",
+      "peste-seicento-nord",
+      "peste-napoli-1656"
     ]
   },
   {
@@ -516,7 +520,8 @@
     "order": 1763,
     "cards": [
       "moderna",
-      "stati-uniti"
+      "stati-uniti",
+      "rivoluzione-americana"
     ]
   },
   {
