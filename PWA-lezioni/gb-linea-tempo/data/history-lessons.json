@@ -142,7 +142,8 @@
     "year": "III",
     "order": 300,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "scisma-occidente"
     ]
   },
   {
@@ -174,7 +175,8 @@
     "year": "III",
     "order": 600,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "conquista-normanna-sicilia"
     ]
   },
   {
@@ -183,7 +185,8 @@
     "year": "III",
     "order": 800,
     "cards": [
-      "medioevo"
+      "medioevo",
+      "benefici-feudali-1037"
     ]
   },
   {
@@ -291,7 +294,8 @@
     "cards": [
       "medioevo",
       "moderna",
-      "rinascimento"
+      "rinascimento",
+      "costantinopoli-1453"
     ]
   },
   {

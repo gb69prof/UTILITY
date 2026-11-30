@@ -176,6 +176,38 @@
     "color": "#825942"
   },
   {
+    "id": "benefici-feudali-1037",
+    "name": "I benefici feudali nel Regno d’Italia",
+    "start": {
+      "year": 1037,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1037,
+      "era": "CE"
+    },
+    "history": "Nel 1037 Corrado II tutelò i benefici dei vassalli minori nel Regno d’Italia e la loro trasmissione ereditaria. È una tappa di un processo graduale, non la nascita del feudalesimo.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "conquista-normanna-sicilia",
+    "name": "La conquista normanna della Sicilia",
+    "start": {
+      "year": 1061,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1091,
+      "era": "CE"
+    },
+    "history": "La conquista cambiò il potere politico dell’isola. La lezione segue anche i contatti tra cristiani e musulmani e la pluralità linguistica della successiva corte normanna.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "lotta-investiture",
     "name": "Lotta per le investiture",
     "start": {
@@ -288,6 +320,22 @@
     "color": "#825942"
   },
   {
+    "id": "scisma-occidente",
+    "name": "Scisma d’Occidente",
+    "start": {
+      "year": 1378,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1417,
+      "era": "CE"
+    },
+    "history": "Dalla doppia elezione del 1378 all’elezione di Martino V a Costanza, che ricompose l’unità largamente riconosciuta della Chiesa latina.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "giovanna-arco",
     "name": "Giovanna d’Arco",
     "start": {
@@ -299,6 +347,22 @@
       "era": "CE"
     },
     "history": "Da Orléans e dall’incoronazione di Carlo VII a Reims al processo e alla condanna a Rouen. La fascia indica gli anni della sua azione pubblica.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "costantinopoli-1453",
+    "name": "Conquista ottomana di Costantinopoli",
+    "start": {
+      "year": 1453,
+      "era": "CE"
+    },
+    "end": {
+      "year": 1453,
+      "era": "CE"
+    },
+    "history": "La presa della città da parte di Mehmed II segnò la fine dell’Impero bizantino. La lezione confronta il 1453 con il 1492 e il 1517, tre date che illuminano trasformazioni diverse.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
