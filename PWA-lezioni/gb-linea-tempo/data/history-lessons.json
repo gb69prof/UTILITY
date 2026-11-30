@@ -54,6 +54,42 @@
     ]
   },
   {
+    "title": "Le guerre persiane",
+    "url": "https://gbprof.it/I-anno/Storia/Guerre-persiane/",
+    "year": "I",
+    "order": -499,
+    "cards": [
+      "antichita",
+      "greci",
+      "persiani",
+      "guerre-persiane"
+    ]
+  },
+  {
+    "title": "La guerra del Peloponneso",
+    "url": "https://gbprof.it/I-anno/Storia/Guerra-del-Peloponneso/",
+    "year": "I",
+    "order": -431,
+    "cards": [
+      "antichita",
+      "greci",
+      "guerra-del-peloponneso"
+    ]
+  },
+  {
+    "title": "Alessandro Magno",
+    "url": "https://gbprof.it/I-anno/Storia/Alessandro-Magno/",
+    "year": "I",
+    "order": -336,
+    "cards": [
+      "antichita",
+      "greci",
+      "persiani",
+      "ellenismo",
+      "alessandro-magno"
+    ]
+  },
+  {
     "title": "Cesare e Augusto",
     "url": "https://gbprof.it/II-anno/Storia/cesare-e-augusto/index.html",
     "year": "II",

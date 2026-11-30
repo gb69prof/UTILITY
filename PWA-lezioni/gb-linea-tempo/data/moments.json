@@ -32,6 +32,22 @@
     "color": "#825942"
   },
   {
+    "id": "guerre-persiane",
+    "name": "Le guerre persiane",
+    "start": {
+      "year": 499,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 479,
+      "era": "BCE"
+    },
+    "history": "Dalla rivolta ionica alla vittoria greca di Platea. Maratona, Termopili e Salamina aiutano a capire come le poleis affrontarono l’Impero achemenide.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "sparta-societa",
     "name": "Sparta: società e cultura",
     "start": {
@@ -43,6 +59,38 @@
       "era": "BCE"
     },
     "history": "Dalle Termopili a Leuttra: due riferimenti per collocare la Sparta classica. La lezione ricostruisce istituzioni, educazione e gruppi sociali senza attribuire loro una data unica di nascita.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "guerra-del-peloponneso",
+    "name": "La guerra del Peloponneso",
+    "start": {
+      "year": 431,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 404,
+      "era": "BCE"
+    },
+    "history": "Dallo scoppio della guerra tra le alleanze di Atene e Sparta alla resa ateniese. La lezione segue anche l’intervento in Sicilia e distingue la resa dalla restaurazione democratica del 403 a.C.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
+    "id": "alessandro-magno",
+    "name": "Alessandro Magno",
+    "start": {
+      "year": 336,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 323,
+      "era": "BCE"
+    },
+    "history": "Dall’ascesa al trono macedone alla morte a Babilonia: le conquiste in Asia, il problema della successione e il passaggio all’età ellenistica.",
     "region": "Europa e Mediterraneo",
     "type": "momento storico",
     "color": "#825942"
