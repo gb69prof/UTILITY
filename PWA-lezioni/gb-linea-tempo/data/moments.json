@@ -96,6 +96,22 @@
     "color": "#825942"
   },
   {
+    "id": "parola-in-assemblea",
+    "name": "La parola in assemblea",
+    "start": {
+      "year": 427,
+      "era": "BCE"
+    },
+    "end": {
+      "year": 427,
+      "era": "BCE"
+    },
+    "history": "Nel 427 a.C. l’assemblea ateniese torna a discutere la sorte di Mitilene: Tucidide racconta lo scontro tra Cleone e Diodoto. Il dibattito è il caso guida di un approfondimento sul diritto di parola, la persuasione dei sofisti e il modo in cui Socrate mette alla prova le opinioni.",
+    "region": "Europa e Mediterraneo",
+    "type": "momento storico",
+    "color": "#825942"
+  },
+  {
     "id": "alessandro-magno",
     "name": "Alessandro Magno",
     "start": {
